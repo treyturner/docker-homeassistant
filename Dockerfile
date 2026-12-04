@@ -238,7 +238,7 @@ RUN \
   uv pip install \
     homeassistant==${HASS_RELEASE} && \
   uv pip install --reinstall --no-deps \
-    "python-kasa @ git+https://github.com/treyturner/python-kasa.git@5b3b71db141b22c9789854155fb103c9b3bf2240" && \
+    "python-kasa @ git+https://github.com/treyturner/python-kasa.git@b5c2011747eca5aceb7da5d9ddc39d978fa45e63" && \
   for cleanfiles in *.pyc *.pyo; do \
     find /usr/local/lib/python3.*  -iname "${cleanfiles}" -exec rm -f '{}' + ; \
   done && \
